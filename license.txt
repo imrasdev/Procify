@@ -1,0 +1,12 @@
+Procify — End User License Agreement
+
+By installing Procify, you agree to the following:
+
+1. This software modifies Windows registry settings and system services to reduce
+   background process load and improve system performance.
+2. All changes are applied to the local machine only.
+3. A Windows Restore Point is strongly recommended before use.
+4. The author is not responsible for any system issues arising from use of this software.
+5. This software is provided as-is with no warranty of any kind.
+
+Use at your own discretion.
